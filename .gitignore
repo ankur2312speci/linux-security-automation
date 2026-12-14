@@ -1,0 +1,5 @@
+logs/
+*.log
+*.gz
+*.env
+*.key

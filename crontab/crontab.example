@@ -1,0 +1,1 @@
+0 2 * * * /home/firstaid/linux-security-automation/scripts/01_log_rotation.sh >> /home/firstaid/linux-security-automation/logs/cleanup.log 2>&1
