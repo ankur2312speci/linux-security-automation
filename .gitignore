@@ -3,3 +3,4 @@ logs/
 *.gz
 *.env
 *.key
+reports/
