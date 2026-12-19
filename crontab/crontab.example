@@ -2,3 +2,4 @@
 55 23 * * * $HOME/linux-security-automation/scripts/02_failed_ssh_summary.sh >> $HOME/linux-security-automation/logs/ssh_summary_cron.log 2>&1
 */15 * * * * $HOME/linux-security-automation/scripts/03_cron_auditor.sh >> $HOME/linux-security-automation/logs/cron_audit.log 2>&1
 0 * * * * $HOME/linux-security-automation/scripts/04_disk_alert.sh >> $HOME/linux-security-automation/logs/disk_cron.log 2>&1
+*/30 * * * * $HOME/linux-security-automation/scripts/05_file_integrity.sh >> $HOME/linux-security-automation/logs/integrity_cron.log 2>&1
