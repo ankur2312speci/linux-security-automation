@@ -1,5 +1,4 @@
-# Cron entries for Linux Security Automation Lab
-# Install with: crontab -e (replace /home/firstaid with your own home path)
-
-0 2 * * * /home/firstaid/linux-security-automation/scripts/01_log_rotation.sh >> /home/firstaid/linux-security-automation/logs/cleanup.log 2>&1
-55 23 * * * /home/firstaid/linux-security-automation/scripts/02_failed_ssh_summary.sh >> /home/firstaid/linux-security-automation/logs/ssh_summary_cron.log 2>&1
+0 2 * * * $HOME/linux-security-automation/scripts/01_log_rotation.sh >> $HOME/linux-security-automation/logs/cleanup.log 2>&1
+55 23 * * * $HOME/linux-security-automation/scripts/02_failed_ssh_summary.sh >> $HOME/linux-security-automation/logs/ssh_summary_cron.log 2>&1
+*/15 * * * * $HOME/linux-security-automation/scripts/03_cron_auditor.sh >> $HOME/linux-security-automation/logs/cron_audit.log 2>&1
+0 * * * * $HOME/linux-security-automation/scripts/04_disk_alert.sh >> $HOME/linux-security-automation/logs/disk_cron.log 2>&1
